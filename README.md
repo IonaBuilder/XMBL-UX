@@ -1,14 +1,4 @@
-# XMBL Developer Tool
-
-A modern, terminal-inspired development console for building decentralized applications with composition-based architecture.
-
-## Features
-
-- 🖥️ Terminal-style AI prompt interface
-- 🧩 Drag-and-drop component selection
-- ✅ Real-time build task tracking
-- 👁️ Live preview of generated apps
-- 🌐 P2P network integration ready
+# XMBL UX
 
 ## Quick Start
 
